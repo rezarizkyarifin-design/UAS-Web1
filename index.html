@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Undangan Pernikahan | Mahalini & Rizky</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   
+  
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-box fade-in">
+      <h2>Undangan Pernikahan</h2>
+      <h1>Mahalini & Rizky</h1>
+      <p class="date">Sabtu, 20 Januari 2026</p>
+      <p class="date">Kepada yth: Bpk/Ibu/Saudara/i</p>
+      <p class="date">Reza</p>
+      <button onclick="revealAndScroll('mempelai')">Lihat Undangan</button>
+    </div>
+  </section>
+
+  <div id="hidden-content" class="hidden" aria-hidden="true">
+
+    <!-- MEMPELAI -->
+    <section class="section fade-up" id="mempelai">
+      <h3>Mempelai</h3>
+      <div class="couple">
+        <div class="person">
+          <img src="https://awsimages.detik.net.id/community/media/visual/2025/01/21/mahalini-hamil_43.jpeg">
+          <h4>Mahalini</h4>
+          <p>Putri dari Bapak Ahmad & Ibu Siti</p>
+        </div>
+
+        <div class="person">
+          <img src="https://image.popmama.com/post/20240519/6-mM9CnqX8IAmdY5IOShNNhmDa8I3ncgEQ.jpg">
+          <h4>Rizky</h4>
+          <p>Putra dari Bapak Ini & Ibu Itu</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- AYAT AL-QURAN -->
+<section class="section fade-up" id="ayat">
+
+  <div class="ayat-box">
+    <p class="arab">
+      وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُمْ مِنْ أَنْفُسِكُمْ أَزْوَاجًا
+      لِتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُمْ مَوَدَّةً وَرَحْمَةً
+    </p>
+    <p class="arti">
+      “Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu
+      pasangan hidup dari jenismu sendiri supaya kamu mendapat ketenangan,
+      dan dijadikan-Nya di antaramu rasa kasih dan sayang.”
+    </p>
+    <span class="surah">QS. Ar-Rum : 21</span>
+  </div>
+</section>
+
+
+    <!-- ACARA -->
+    <section class="section fade-up" id="acara">
+      <h3>Acara Pernikahan</h3>
+      <div class="events">
+        <div class="event">
+          <h4>Akad Nikah</h4>
+          <p>Sabtu, 20 Januari 2026</p>
+          <p>08.00 WIB</p>
+          <p>Masjid Agung Kota Sukabumi</p>
+        </div>
+
+        <div class="event">
+          <h4>Resepsi</h4>
+          <p>Sabtu, 20 Januari 2026</p>
+          <p>11.00 - 14.00 WIB</p>
+          <p>Gedung DPR RI</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+<section class="section fade-up" id="gallery">
+  <h3>Wedding Gallery</h3>
+
+  <div class="gallery">
+    <img src="https://akcdn.detik.net.id/visual/2024/05/08/potret-pre-wedding-mahalini-rizky-febian-pakai-adat-bali-meski-nanti-menikah-secara-islam-1_11.jpeg?w=720&q=90">
+    <img src="https://cdn.rri.co.id/berita/Surabaya/o/1715131651965-011684800_1715097743-rizky_febian_-_mahalini/aqk1qjcv2zuy1de.webp">
+    <img src="https://i.pinimg.com/736x/d0/f8/5c/d0f85ce362a9fc4ca994967dfb7323f2.jpg">
+    <img src="https://i.pinimg.com/736x/b5/28/8b/b5288bd4412af0db84c67bb3aff51776.jpg">
+    <img src="https://image.idntimes.com/post/20240508/snapinstaapp-441766844-409543061853287-3774991974082029951-n-1080-2cda05422acc56070ad96b851bdc051d.jpg">
+    <img src="https://media.suara.com/pictures/1600x840/2024/05/08/56364-potret-prewedding-rizky-febian-dan-mahalini.jpg">
+  </div>
+</section>
+
+
+    <!-- LOKASI -->
+<section class="section fade-up" id="lokasi">
+  <h3>Lokasi Acara</h3>
+
+  <div class="map-wrap">
+    <iframe
+      src="https://www.google.com/maps?q=Masjid%20Agung%20Kota%20Sukabumi&output=embed"
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+
+    <a 
+      href="https://www.google.com/maps?q=Masjid+Agung+Kota+Sukabumi"
+      target="_blank"
+      class="map-btn">
+      📍 Buka di Google Maps
+    </a>
+  </div>
+</section>
+
+
+    <!-- UCAPAN & DOA -->
+<section class="section fade-up" id="ucapan">
+  <h3>Ucapan & Doa Terbaikmu</h3>
+
+  <div class="rsvp-wrap">
+    <form id="doa-form" class="rsvp-form">
+      <label>Nama *</label>
+      <input name="name" required placeholder="Nama Anda">
+
+      <label>Ucapan & Doa *</label>
+      <textarea name="message" rows="4" required
+        placeholder="Tuliskan ucapan dan doa terbaik untuk kami..."></textarea>
+
+      <button type="submit">Kirim Ucapan</button>
+      <p id="doa-feedback"></p>
+
+      <!-- UCAPAN MUNCUL DI SINI -->
+  <div id="listUcapan" class="ucapan-list"></div>
+    </form>
+  </div>
+</section>
+
+  </div>
+
+  <!-- HADIAH -->
+<section class="section fade-up" id="hadiah">
+  <h3>Hadiah</h3>
+
+  <div class="gift-wrap">
+    <p class="gift-text">
+      Doa restu Anda merupakan karunia yang sangat berarti bagi kami.
+      Namun apabila berkenan memberikan tanda kasih, dapat disalurkan melalui:
+    </p>
+
+    <div class="gift-cards">
+
+      
+
+      <!-- Rekening Mempelai Wanita -->
+      <div class="gift-card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/0/02/Bank_BRI_2000.svg" alt="BRI">
+        <h4>Noname</h4>
+        <p class="rekening">1234 5678 9012</p>
+        <p class="bank">Bank BRI</p>
+        <button onclick="copyRek('123456789012')">Salin No. Rekening</button>
+      </div>
+
+      <!-- Rekening Mempelai Pria -->
+      <div class="gift-card">
+        <img src="https://www.bca.co.id/-/media/Feature/Card/List-Card/Tentang-BCA/Brand-Assets/Logo-BCA/Logo-BCA_Biru.png" alt="BCA">
+        <h4>Reza</h4>
+        <p class="rekening">31542448</p>
+        <p class="bank">Bank BCA</p>
+        <button onclick="copyRek('31542448')">Salin No. Rekening</button>
+      </div>
+
+
+  <!-- AUDIO MP3 -->
+<audio id="bg-music" loop>
+  <source src="sda.mp3" type="audio/mpeg">
+  Browser Anda tidak mendukung audio.
+</audio>
+  
+  <div class="audio-player">
+    <button id="music-toggle">▶️</button>
+    <button id="music-mute">🔈</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
